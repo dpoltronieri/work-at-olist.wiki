@@ -80,9 +80,6 @@ After everything is prepared, it simply returns the total continous minutes in t
 
 ```python
         deltaSeconds = finalTime - initialTime
-        ################################################################
-        #print("timdelta: ", deltaSeconds, "total minutes", int(deltaSeconds.total_seconds() / 60))
-        ################################################################
         billableMinutes = int(deltaSeconds.total_seconds() / 60)
 
         return billableMinutes
