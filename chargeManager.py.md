@@ -90,7 +90,7 @@ After everything is prepared, it simply returns the total continous minutes in t
 
 ### getCharge
 
-its the **meat**
+The most important method, it calls the other methods and returns the value of the call.
 
 ```python
     def getCharge(self, initialTime, finalTime):
