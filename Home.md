@@ -1,6 +1,6 @@
 # Welcome
 
-This is the **Work at Olist Challenge** implemented by **Daniel Pereira Poltronieri** wiki. It is the documentation and execution manual for the **Python** server and the database that accompanies it.
+This is the **Work at Olist Challenge** wiki implemented by **Daniel Pereira Poltronieri**. It is the documentation and execution manual for the **Python** server and the database that accompanies it.
 
 ## About
 
