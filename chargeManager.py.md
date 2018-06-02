@@ -87,3 +87,17 @@ After everything is prepared, it simply returns the total continous minutes in t
 
         return billableMinutes
 ```
+
+### getCharge
+
+its the **meat**
+
+```python
+    def getCharge(self, initialTime, finalTime):
+        initialTime = ChargeManager.formatTime(initialTime)
+        finalTime = ChargeManager.formatTime(finalTime)
+
+        billableMinutes = self.getBillableMinutes(initialTime, finalTime)
+        charge = self.standingCharge + billableMinutes * self.minuteCharge
+        return int(charge * 100) / 100
+```
