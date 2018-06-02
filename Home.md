@@ -1,4 +1,4 @@
-# Wellcome
+# Welcome
 
 This is the **Work at Olist Challenge** implemented by **Daniel Pereira Poltronieri** wiki. It is the documentation and execution manual for the **Python** server and the database that accompanies it.
 
@@ -17,8 +17,6 @@ The development ambient was a *Linux* virtual machine with the *Atom* text edito
 
 ## Tests
 
+Unittest was used on the chargeManager class and is detailed on [chargeManager Test]. The server was tested manually.
+
 ## Deployment
-
-## Funcionamento
-
-O servidor foi testado localmente em uma máquina Linux, e utiliza para o método POST para a maior parte da comunicação, com compilação deles em [Curl](Curl/) e internamente, ele recebe, processa e devolve a requisição em um json, com detalhes da execução do caminho **/transactions** em [Transações](Transações/).
