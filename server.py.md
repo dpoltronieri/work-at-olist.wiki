@@ -1,6 +1,6 @@
 Implementado em duas classes, com o fluxograma:
 
-![](https://lh3.googleusercontent.com/qcEH_VVMgL_wslo9ZmlKTHliJjb8oBrgDL46aVo6SbfhBZvDs-f8XZuiXNJ4pkFkhCHE73yUOooJwsSz0i1W=w1920-h910)
+![](https://lh6.googleusercontent.com/_-0StyARMEIz05dG2yNJJ06gEjQnKx69NCWIrYy9thPq6IqNTBSeRcJUeGg3Oj3OZ17tmOufTiFag6pDXit_=w1920-h959)
 
 ## CallCentral
 
