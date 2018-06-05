@@ -38,7 +38,7 @@ This method receives two datetime objects and uses the object internal data to r
 
 Implemented with recurssion, it first bissects the call time in smaller, continuous chunks. rightMiddleTime is defined either as the first day of the month, or the first minute of the day. With rightMiddleTime and leftmiddleTime one second apart from each other.
 
-![](https://lh6.googleusercontent.com/Zw8BZkUk8a4AAE2ac1r8ZBuSTaLgx2770d5tTWVWW7r1uK2EvmHopllWqatRB1lhNDNMJnZtJGrFhJnJgZDU=w1920-h910-rw)
+![](getBillableMinutes.png)
 
 ```python
         if finalTime.month != initialTime.month:
