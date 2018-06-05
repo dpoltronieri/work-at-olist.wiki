@@ -21,7 +21,7 @@ Unittest was used on the chargeManager class and is detailed on [test_chargeMana
 
 ## Deployment
 
-The application is deployed freely on [**PythonAnywhere**](https://www.pythonanywhere.com) in the address [*dpoltronieri.pythonanywhere.com*](dpoltronieri.pythonanywhere.com).
+The application is deployed freely on [**PythonAnywhere**](https://www.pythonanywhere.com) in the address [*dpoltronieri.pythonanywhere.com*](https://dpoltronieri.pythonanywhere.com).
 
 ## Usage
 
