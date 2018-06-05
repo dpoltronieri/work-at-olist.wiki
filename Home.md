@@ -13,10 +13,10 @@ A minnimal *SQL* database was created using the **SQLite** tool. It contains onl
 
 ## Development
 
-The development ambient was a *Linux* virtual machine with the *Atom* text editor. The comunication uses the *POST* method to send and receive **JSON** data to the server. Detailed information about the classes is avalable in [server.py] and [chargeManager.py]
+The development ambient was a *Linux* virtual machine with the *Atom* text editor. The comunication uses the *POST* method to send and receive **JSON** data to the server. Detailed information about the classes is avalable in [server.py](server.py) and [chargeManager.py](chargeManager.py)
 
 ## Tests
 
-Unittest was used on the chargeManager class and is detailed on [chargeManager Test]. The server was tested manually.
+Unittest was used on the chargeManager class and is detailed on [test_chargeManager](test_chargeManager). The server was tested manually.
 
 ## Deployment

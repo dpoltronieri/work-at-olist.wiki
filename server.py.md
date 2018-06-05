@@ -1,4 +1,4 @@
-Implementado em duas classes, com o fluxograma:
+Implementado em dois paths, com o fluxograma:
 
 ![](server.py.png)
 
@@ -21,3 +21,21 @@ The data is stored in the database in the epoch timestamp method for faster data
 ```
 
 ## BillCentral
+
+This class get the calls from the database and instantiates a bill from \_periodStart to \_periodEnd, it first gets the data from a database querry, and then repacks this way:
+
+```python
+# Jsonify the result from the query
+calls_json = {}  # Temporary dictionary (each call)
+bill_json = {}  # final dictionary (the entire bill)
+for call in _query.fetchall():
+    calls_json["Destination"] = call[1]
+    # TODO check this again
+    calls_json["Start"] = datetime.datetime.fromtimestamp(call[2]).isoformat()
+    calls_json["End"] = datetime.datetime.fromtimestamp(call[3]).isoformat()
+    calls_json["Value"] = call[4]
+    bill_json[str(call[0])] = calls_json
+    calls_json = {}  # clears the temp dict
+
+return bill_json
+```
